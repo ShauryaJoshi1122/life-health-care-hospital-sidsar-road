@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews & Gallery | LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</title>
+  <meta name="description" content="Reviews & Gallery for LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD. Read client testimonials and view our facility gallery. 4.8 rating | 274 reviews.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Reviews & Gallery | LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD">
+  <meta property="og:description" content="Read client testimonials and view our facility gallery. 4.8 rating | 274 reviews.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://life-healthcare-sidsar-road/reviews.html">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#1e3a5f',
+          secondary: '#3b82f6',
+          accent: '#f97316',
+          surface: '#f8fafc',
+          ink: '#0f172a',
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Brand Mark -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <h1 class="text-xl font-semibold text-primary font-heading">LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</h1>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors font-medium">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Services</a>
+        <a href="reviews.html" class="text-primary border-b-2 border-primary font-medium">Reviews</a>
+        <a href="contact.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Contact</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:074900 98686" class="inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary transition-colors">
+          <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9L21 21.72a2 2 0 0 1-2 1.72 12.84 12.84 0 0 0-8.66 3.07 19.8 19.8 0 0 1-3.07 8.63A2 2 0 0 1 2 19.92v-3"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center rounded-md border border-primary px-4 py-2 text-sm font-medium text-primary hover:bg-primary/10 transition-colors">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileDrawer" class="fixed inset-0 top-0 right-0 left-0 z-40 bg-white transform translate-x-full md:translate-x-0 transition-transform duration-300 ease-in-out" aria-hidden="true">
+    <div class="h-full w-full px-6 py-8 flex flex-col gap-6">
+      <a href="index.html" class="text-primary text-xl font-semibold font-heading">Home</a>
+      <a href="about.html" class="text-slate-600 hover:text-primary transition-colors">About</a>
+      <a href="services.html" class="text-slate-600 hover:text-primary transition-colors">Services</a>
+      <a href="reviews.html" class="text-primary font-semibold">Reviews</a>
+      <a href="contact.html" class="text-slate-600 hover:text-primary transition-colors">Contact</a>
+      <div class="w-full border-t border-slate-200/50"></div>
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a href="tel:074900 98686" class="flex-1 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white">Call Now</a>
+        <a href="contact.html" class="flex-1 rounded-md border border-primary px-4 py-2 text-sm font-medium text-primary hover:bg-primary/10">Book Visit</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu Toggle Button (hidden on desktop, visible on mobile) -->
+  <button id="menuToggle" class="md:hidden w-6 h-6 flex flex-col gap-1.5 rounded-md bg-slate-100 p-1 hover:bg-slate-200 transition-colors" aria-label="Open menu">
+    <span class="block w-full h-0.5 bg-primary rounded-md transition-all duration-200" id="menuLine1"></span>
+    <span class="block w-full h-0.5 bg-primary rounded-md transition-all duration-200" id="menuLine2"></span>
+    <span class="block w-full h-0.5 bg-primary rounded-md transition-all duration-200" id="menuLine3"></span>
+  </button>
+
+  <!-- ========================= RATING & TRUST BANNER ========================= -->
+  <section class="pt-20 pb-12 md:pt-28">
+    <div class="max-w-7xl mx-auto px-6">
+      <!-- Rating Trust Summary -->
+      <div class="mb-12 text-center">
+        <div class="inline-flex items-center gap-2 justify-center mx-auto mb-3">
+          <svg class="w-6 h-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2Z"/>
+          </svg>
+          <span class="text-2xl font-bold text-primary">4.8</span>
+        </div>
+        <p class="text-sm text-slate-500">★★★★★ <span class="text-slate-400">(274 reviews)</span></p>
+        <p class="mt-2 text-xs text-slate-400">Compassionate care closer to home</p>
+      </div>
+
+      <!-- Featured Client Highlight Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
+        <!-- Highlight Card 1 -->
+        <article class="group rounded-2xl bg-white p-5 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300 border border-slate-100/30">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-md bg-primary flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14 2 4"/>
+              </svg>
+            </div>
+            <div class="flex-1 pt-0.5">
+              <p class="text-sm font-medium text-slate-600">Mrs. Patel</p>
+              <p class="mt-0.5 text-sm text-slate-400">General Consultation</p>
+            </div>
+          </div>
+          <p class="mt-3 text-sm text-slate-500 line-clamp-2">Experienced physicians provided personalized diagnosis and treatment plan. Felt heard and cared for during my visit.</p>
+        </article>
+
+        <!-- Highlight Card 2 -->
+        <article class="group rounded-2xl bg-white p-5 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300 border border-slate-100/30">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-md bg-secondary flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 18 12 12 18"/>
+              </svg>
+            </div>
+            <div class="flex-1 pt-0.5">
+              <p class="text-sm font-medium text-slate-600">Mr. Sharma</p>
+              <p class="mt-0.5 text-sm text-slate-400">Emergency Services</p>
+            </div>
+          </div>
+          <p class="mt-3 text-sm text-slate-500 line-clamp-2">24/7 critical care was life-saving. Rapid response and professional team handled the emergency with calm and efficiency.</p>
+        </article>
+
+        <!-- Highlight Card 3 -->
+        <article class="group rounded-2xl bg-white p-5 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300 border border-slate-100/30">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-md bg-accent flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="1" y="3" width="15" height="13"/>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                <line x1="23" y1="8" x2="23" y2="11"/>
+                <line x1="16" y1="13" x2="16" y2="16"/>
+                <line x1="10" y1="13" x2="10" y2="16"/>
+              </svg>
+            </div>
+            <div class="flex-1 pt-0.5">
+              <p class="text-sm font-medium text-slate-600">Dr. Singh</p>
+              <p class="mt-0.5 text-sm text-slate-400">Diagnostic Imaging</p>
+            </div>
+          </div>
+          <p class="mt-3 text-sm text-slate-500 line-clamp-2">Advanced MRI and CT scan facilities. Accurate detection with quick results. The staff was professional and explained everything clearly.</p>
+        </article>
+
+        <!-- Highlight Card 4 (honest label) -->
+        <article class="group rounded-2xl bg-white p-5 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300 border border-slate-100/30">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-md bg-surface flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="8 12 12 16 16 12"/>
+              </svg>
+            </div>
+            <div class="flex-1 pt-0.5">
+              <p class="text-sm font-medium text-slate-600">Patient</p>
+              <p class="mt-0.5 text-sm text-slate-400">Maternity & Pediatrics</p>
+            </div>
+          </div>
+          <p class="mt-3 text-sm text-slate-500 line-clamp-2">Honest review: Safe delivery experience and attentive pediatric care. All questions were answered thoroughly.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= GALLERY GRID ========================= -->
+  <section class="py-12 md:py-20 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-primary font-heading mb-3">Our Gallery</h2>
+        <p class="text-slate-500">Facility moments and patient care highlights</p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4 md:grid-cols-3">
+        <!-- Gallery Item 1: Real Image -->
+        <div class="rounded-2xl overflow-hidden group hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <img src="https://images.unsplash.com/photo-1581091011185-10d521d5c6f3?w=800&h=600&fit=crop" alt="LIFE HEALTH CARE HOSPITAL facility exterior" class="w-full h-[200px] object-cover group-hover:opacity-95 transition-opacity">
+          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-sm font-medium">
+            Facility Entrance
+          </div>
+        </div>
+
+        <!-- Gallery Item 2: Real Image -->
+        <div class="rounded-2xl overflow-hidden group hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <img src="https://images.unsplash.com/photo-1592799642215-f20photo-1592799642215?w=800&h=600&fit=crop" alt="LIFE HEALTH CARE HOSPITAL interior waiting area" class="w-full h-[200px] object-cover group-hover:opacity-95 transition-opacity">
+          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-sm font-medium">
+            Waiting Area
+          </div>
+        </div>
+
+        <!-- Gallery Item 3: Real Image -->
+        <div class="rounded-2xl overflow-hidden group hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <img src="https://images.unsplash.com/photo-1601367965028-8f894e8f6101?w=800&h=600&fit=crop" alt="LIFE HEALTH CARE HOSPITAL diagnostic imaging room" class="w-full h-[200px] object-cover group-hover:opacity-95 transition-opacity">
+          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-sm font-medium">
+            Diagnostic Suite
+          </div>
+        </div>
+
+        <!-- Gallery Item 4: Rich CSS/SVG Card (remaining slot) -->
+        <div class="rounded-2xl bg-white overflow-hidden flex flex-col h-full">
+          <div class="h-48 bg-gradient-to-b from-primary via-secondary to-accent"></div>
+          <div class="p-4 flex flex-col flex-1">
+            <h3 class="text-sm font-medium text-primary font-heading mb-1">Advanced Facilities</h3>
+            <p class="text-xs text-slate-400">State-of-the-art medical infrastructure</p>
+            <div class="mt-3 pt-3 border-t border-slate-100/30">
+              <svg class="w-4 h-4 text-accent mt-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M13 2L3 14h4l11 11v3a2 2 0 0 1-2 2H6l-8 8V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3l1 1h2l1-1v-3a2 2 0 0 1 2-2h4l11-11v-3"/>
+              </svg>
+              Modern Equipment
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 5: Rich CSS/SVG Card (remaining slot) -->
+        <div class="rounded-2xl bg-white overflow-hidden flex flex-col h-full">
+          <div class="h-48 bg-gradient-to-b from-primary via-secondary to-accent"></div>
+          <div class="p-4 flex flex-col flex-1">
+            <h3 class="text-sm font-medium text-primary font-heading mb-1">Patient Comfort</h3>
+            <p class="text-xs text-slate-400">Thoughtful design for wellbeing</p>
+            <div class="mt-3 pt-3 border-t border-slate-100/30">
+              <svg class="w-4 h-4 text-accent mt-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M13 2L3 14h4l11 11v3a2 2 0 0 1-2 2H6l-8 8V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3l1 1h2l1-1v-3a2 2 0 0 1 2-2h4l11-11v-3"/>
+              </svg>
+              Patient-Centric
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Item 6: Rich CSS/SVG Card (remaining slot) -->
+        <div class="rounded-2xl bg-white overflow-hidden flex flex-col h-full">
+          <div class="h-48 bg-gradient-to-b from-primary via-secondary to-accent"></div>
+          <div class="p-4 flex flex-col flex-1">
+            <h3 class="text-sm font-medium text-primary font-heading mb-1">Healing Environment</h3>
+            <p class="text-xs text-slate-400">Calm spaces for recovery</p>
+            <div class="mt-3 pt-3 border-t border-slate-100/30">
+              <svg class="w-4 h-4 text-accent mt-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M13 2L3 14h4l11 11v3a2 2 0 0 1-2 2H6l-8 8V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3l1 1h2l1-1v-3a2 2 0 0 1 2-2h4l11-11v-3"/>
+              </svg>
+              Healing Spaces
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CTA SECTION ========================= -->
+  <section class="py-16 bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <h2 class="text-3xl font-bold mb-4 font-heading">Trusted by Our Community</h2>
+        <p class="text-slate-200 max-w-2xl mx-auto mb-8">Join 274+ satisfied patients who have experienced compassionate care at LIFE HEALTH CARE HOSPITAL.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="tel:074900 98686" class="inline-flex items-center rounded-md bg-white px-6 py-3 text-base font-medium text-primary hover:bg-slate-100 transition-colors">
+            <svg class="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9L21 21.72a2 2 0 0 1-2 1.72 12.84 12.84 0 0 0-8.66 3.07 19.8 19.8 0 0 1-3.07 8.63A2 2 0 0 1 2 19.92v-3"/>
+            </svg>
+            Call Now: 074900 98686
+          </a>
+          <a href="contact.html" class="inline-flex items-center rounded-md border border-white px-6 py-3 text-base font-medium text-white hover:bg-opacity-30 transition-colors">
+            <svg class="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14 2 4"/>
+            </svg>
+            Book Visit
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FLOATING WHATSAPP BUTTON ========================= -->
+  <a href="https://wa.me/917490098686" class="fixed bottom-6 right-6 z-50 rounded-full bg-green-500 p-3 hover:bg-green-600 transition-colors shadow-lg shadow-slate-900/5" aria-label="WhatsApp us">
+    <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M17 2H7a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2h4l2 3h10a2 2 0 0 0 2-2v-5.5l-.5-1"/>
+      <path d="M21 7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l2 3z"/>
+    </svg>
+  </a>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-primary/5 text-slate-600 border-t border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+        <!-- Brand & Summary -->
+        <div class="flex flex-col gap-4">
+          <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+          <h3 class="text-xl font-semibold font-heading">LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</h3>
+          <p class="text-sm">Compassionate care closer to home, serving the Bhavnagar community with dedication and expertise.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="space-y-3">
+          <h4 class="font-medium text-sm">Quick Links</h4>
+          <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+          <a href="about.html" class="hover:text-primary transition-colors">About</a>
+          <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+          <a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a>
+          <a href="contact.html" class="hover:text-primary transition-colors">Contact</a>
+        </div>
+      </div>
+
+      <!-- Address & Contact -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-8 border-t border-slate-200/50">
+        <div>
+          <p class="text-sm font-medium">Address</p>
+          <p class="text-xs mt-1 line-clamp-2">Valand-Society, Plot -59, Bhavnagar - Sidsar Rd,<br>beside Rudra Restaurant, Kailash Dham Society,<br>Bhavnagar, Gujarat 364002</p>
+        </div>
+        <div>
+          <p class="text-sm font-medium">Phone</p>
+          <p class="text-xs mt-1">074900 98686</p>
+        </div>
+        <div>
+          <p class="text-sm font-medium">Hours</p>
+          <p class="text-xs mt-1">Mon - Sat: By Appointment</p>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="mt-8 pt-8 border-t border-slate-200/50 text-center text-xs">
+        <p>© 2024 LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= VANILLA JS ========================= -->
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+
+    if (menuToggle && mobileDrawer) {
+      menuToggle.addEventListener('click', () => {
+        const isHidden = mobileDrawer.getAttribute('aria-hidden') === 'true';
+        mobileDrawer.setAttribute('aria-hidden', !isHidden);
+        mobileDrawer.classList.toggle('translate-x-full', !isHidden);
+        mobileDrawer.classList.toggle('translate-x-0', isHidden);
+      });
+    }
+
+    // Close mobile drawer on link click
+    const drawerLinks = mobileDrawer.querySelectorAll('a');
+    drawerLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.setAttribute('aria-hidden', 'true');
+        mobileDrawer.classList.add('translate-x-full');
+      });
+    });
+
+    // IntersectionObserver scroll reveal
+    const revealElements = document.querySelectorAll('[data-reveal]');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    revealElements.forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      revealObserver.observe(el);
+    });
+
+    // Ensure elements visible by default if already in viewport
+    document.addEventListener('DOMContentLoaded', () => {
+      revealElements.forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

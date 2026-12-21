@@ -1,0 +1,43 @@
+{
+  "niche": "healthcare",
+  "tone": "trustworthy, compassionate, modern",
+  "tagline": "Compassionate care closer to home",
+  "primary_hex": "#1e3a5f",
+  "secondary_hex": "#3b82f6",
+  "accent_hex": "#f97316",
+  "surface_hex": "#f8fafc",
+  "ink_hex": "#0f172a",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "LH",
+  "services": [
+    {
+      "name": "General Consultation",
+      "short": "Expert physicians for comprehensive health assessments.",
+      "benefit": "Personalized diagnosis and treatment plans."
+    },
+    {
+      "name": "Emergency Services",
+      "short": "24/7 critical care for urgent medical needs.",
+      "benefit": "Rapid response and life-saving interventions."
+    },
+    {
+      "name": "Diagnostic Imaging",
+      "short": "Advanced MRI, CT scan, and X-ray facilities.",
+      "benefit": "Accurate detection for faster recovery."
+    },
+    {
+      "name": "Maternity & Pediatrics",
+      "short": "Specialized care for mothers and children.",
+      "benefit": "Safe deliveries and child health monitoring."
+    },
+    {
+      "name": "Physiotherapy",
+      "short": "Rehabilitation and pain management programs.",
+      "benefit": "Restored mobility and improved quality of life."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}

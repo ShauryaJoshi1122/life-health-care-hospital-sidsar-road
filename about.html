@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</title>
+  <meta name="description" content="About LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD: Compassionate care closer to home. Learn our story, mission, hygiene standards, and team.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="About Us | LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD">
+  <meta property="og:description" content="Compassionate care closer to home">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lifehealthcare-sidsar.com/about.html">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630/1e3a5f/ffffff?text=LIFE+HEALTH+CARE">
+  
+  <!-- Tailwind config via CDN -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e3a5f',
+            secondary: '#3b82f6',
+            accent: '#f97316',
+            surface: '#f8fafc',
+            ink: '#0f172a'
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Valand-Society, Plot -59, Bhavnagar - Sidsar Rd, beside Rudra Restaurant, Kailash Dham Society, Bhavnagar, Gujarat 364002"
+    },
+    "telephone": "074900 98686",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "274"
+    }
+  }
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Brand Mark -->
+        <svg class="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <h1 class="text-2xl font-bold text-primary font-heading">LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</h1>
+      </div>
+      
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="text-primary font-medium relative after:absolute after:block after:w-after after:h-0.5 after:bg-primary after:bottom-0 after:after-rotate-90 after:transition-after">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Reviews</a>
+        <a href="contact.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Contact</a>
+      </nav>
+      
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:074900 98686" class="inline-flex items-center px-4 py-2 border border-primary text-primary text-sm font-medium rounded-full hover:bg-primary/10 transition-all">
+          <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="currentColor"><path d="M2 3h20v2H2V3zm0 6h20v2H2V9zm0 6h20v2H2v-2zm16-6v2h2V9h-2zm0 6v2h2v-2H18zm6.6-3.6l1.4 1.4L15.6 13H9.6l1.4 1.4H5v2h14v-2h-3.8l-1.4-1.4H15z"/></svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-accent/90 transition-all">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 hidden bg-slate-900/95 transform translate-x-full transition-transform duration-300">
+    <div class="h-full flex flex-col p-6 pt-16">
+      <button id="mobileMenuBtn" class="absolute top-4 right-4 w-10 h-10 flex items-center justify-center text-white" aria-label="Close menu">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <nav class="flex flex-col gap-6 text-lg">
+        <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="hover:text-primary transition-colors">Contact</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-slate-700/30">
+        <a href="tel:074900 98686" class="inline-flex items-center px-4 py-2 border border-primary text-primary rounded-full hover:bg-primary/10 transition-all text-sm font-medium">Call Now</a>
+        <a href="https://wa.me/917490098686" class="inline-flex items-center mt-3 px-4 py-2 bg-green-500 text-white rounded-full hover:bg-green-600 transition-all text-sm font-medium">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32 relative">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center">
+        <!-- Story Tag -->
+        <p class="inline-block mb-6 px-4 py-2 bg-primary/10 text-primary text-sm font-medium rounded-full border border-primary/20">
+          Compassionate care closer to home
+        </p>
+        
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold font-heading mb-6 leading-tight">
+          About LIFE HEALTH CARE<br>
+          HOSPITAL-SIDSAR ROAD
+        </h1>
+        
+        <p class="text-xl md:text-2xl text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed">
+          We are dedicated to providing compassionate, comprehensive healthcare services to our community. With state-of-the-art facilities and a patient-first approach, we strive to make quality healthcare accessible to everyone.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= BUSINESS STORY ========================= -->
+  <section class="py-24 md:py-32 relative">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold font-heading mb-6">Our Story</h2>
+          <p class="text-slate-600 leading-relaxed space-y-4">
+            <strong>LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</strong> was founded with a simple mission: to bring compassionate, quality healthcare closer to home for the Bhavnagar community. Located at Valand-Society, Plot -59, beside Rudra Restaurant, our hospital serves as a trusted healthcare partner for families across the region.
+          </p>
+          <p class="text-slate-600 leading-relaxed space-y-4">
+            From our humble beginnings, we have grown to become a trusted healthcare provider with a 4.8-star rating from 274 reviews. Every day, our team works tirelessly to uphold our commitment to excellence, safety, and patient wellbeing.
+          </p>
+        </div>
+        <div class="lg:order-2">
+          <!-- Mission Statement Card -->
+          <div class="bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 border border-slate-200/20">
+            <h3 class="text-xl font-bold font-heading mb-4">Our Mission</h3>
+            <ul class="space-y-3 text-slate-600">
+              <li class="flex items-start">
+                <svg class="w-4 h-4 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>Compassionate care that puts patients first</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-4 h-4 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>Advanced diagnostics for accurate detection</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-4 h-4 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>24/7 emergency services when you need them most</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= STANDARDS GRID ========================= -->
+  <section class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold font-heading mb-4">Quality & Standards</h2>
+        <p class="text-slate-600">We maintain the highest standards of hygiene, quality, and craftsmanship in every aspect of patient care.</p>
+      </div>
+      
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <!-- Card 1: Hygiene -->
+        <div class="bg-primary/5 border border-primary/10 rounded-2xl p-6 hover:bg-primary/10 transition-colors">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 5-5My line 12 7v6l-3-3zm0 6v3h3v-3zm6-9c0 1.66-1.34 3-3 3s-3-1.34-3-3 1.34-3 3-3 3 1.34 3 3zM8.5 13.5l2.5 3.01L21 6l-3.5-4.5L8.5 13.5zM12 3v2m0 12v2m-6.58-2.37l-1.08.87-.86.68.65.86.86-.65.68-.86-.87.68z"/></svg>
+          </div>
+          <h3 class="font-bold font-heading mb-2">Hygiene Standards</h3>
+          <p class="text-slate-500 text-sm">Sterilized equipment and sanitized facilities maintained at all times. Strict infection control protocols followed by all staff.</p>
+        </div>
+        
+        <!-- Card 2: Quality -->
+        <div class="bg-primary/5 border border-primary/10 rounded-2xl p-6 hover:bg-primary/10 transition-colors">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentQuality"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 5-5M12 7v6l-3-3zm0 6v3h3v-3zm6-9c0 1.66-1.34 3-3 3s-3-1.34-3-3 1.34-3 3-3 3 1.34 3 3zM8.5 13.5l2.5 3.01L21 6l-3.5-4.5L8.5 13.5zM12 3v2m0 12v2m-6.58-2.37l-1.08.87-.86.68.65.86.86-.65.68.86-.87.68z"/></svg>
+          </div>
+          <h3 class="font-bold font-heading mb-2">Quality Assurance</h3>
+          <p class="text-slate-500 text-sm">Evidence-based practices and continuous quality improvement. Regular audits and patient feedback integration.</p>
+        </div>
+        
+        <!-- Card 3: Craftsmanship -->
+        <div class="bg-primary/5 border border-primary/10 rounded-2xl p-6 hover:bg-primary/10 transition-colors">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 5-5M12 7v6l-3-3zm0 6v3h3v-3zM6 12c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2zm6-5c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-2 6v2H8v-2h2zM17 17v2h2v-2h-2zm-5-17v2h2v-2h-2zm3.5 3.5c0-.66-.53-1.2-1.2-1.2S19.8 11.84 19.8 12.5 20.33 13.2 20 13.2s1.2.53 1.2 1.2-.53 1.2-1.2 1.2S16.5 14.7 16 14.2zm-7 0c.66 0 1.2-.53 1.2-1.2S13.8 13 13 12.5 12.44 11.8 12 11.8 11.56 11.5 11 11.5z"/></svg>
+          </div>
+          <h3 class="font-bold font-heading mb-2">Craftsmanship</h3>
+          <p class="text-slate-500 text-sm">Experienced specialists delivering personalized care with attention to every detail. Continuous professional development for our team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TEAM & FACILITY ========================= -->
+  <section class="py-24 md:py-32 bg-surface">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold font-heading mb-6">Our Team & Facilities</h2>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            Our multidisciplinary team works collaboratively to provide comprehensive care. Facilities are designed with patient comfort and clinical excellence in mind.
+          </p>
+          
+          <!-- Role Categories - NO fake names -->
+          <div class="space-y-4">
+            <div>
+              <h3 class="font-bold font-heading text-sm mb-3">Clinical Roles</h3>
+              <ul class="text-slate-600 text-sm space-y-1">
+                <li class="flex items-start">
+                  <svg class="w-3.5 h-3.5 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  <span>Lead Specialist</span>
+                </li>
+                <li class="flex items-start">
+                  <svg class="w-3.5 h-3.5 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  <span>Client Care Team</span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-bold font-heading text-sm mb-3">Support Roles</h3>
+              <ul class="text-slate-600 text-sm space-y-1">
+                <li class="flex items-start">
+                  <svg class="w-3.5 h-3.5 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  <span>Operations</span>
+                </li>
+                <li class="flex items-start">
+                  <svg class="w-3.5 h-3.5 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  <span>Diagnostics Team</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="lg:order-2">
+          <!-- Facility Highlights -->
+          <div class="bg-white rounded-2xl p-6 shadow-lg shadow-slate-900/5 border border-slate-200/20">
+            <h3 class="text-xl font-bold font-heading mb-4">Facility Highlights</h3>
+            <ul class="space-y-3 text-slate-600">
+              <li class="flex items-start">
+                <svg class="w-4 h-4 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>Advanced MRI & CT scan facilities</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-4 h-4 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>24/7 Emergency department</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-4 h-4 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>Modern operation theaters</span>
+              </li>
+              <li class="flex items-start">
+                <svg class="w-4 h-4 text-primary flex-sr-0 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>Comfortable patient rooms</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CTA SECTION ========================= -->
+  <section class="py-24 md:py-32 bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center">
+        <h2 class="text-3xl md:text-4xl font-bold font-heading mb-4">Ready to Experience Compassionate Care?</h2>
+        <p class="text-slate-200 mb-8 max-w-2xl mx-auto">Our team is here to help you with personalized healthcare solutions. Visit us or get in touch today.</p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="services.html" class="inline-flex items-center px-6 py-3 bg-white text-primary text-sm font-medium rounded-full hover:bg-slate-200 transition-all">
+            <svg class="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h14v2H5V3zm6 8H5v8h8v-8zm-7 5h5v4H5v-4zm7-5H12v4h8v-4h-8z"/></svg>
+            View Our Services
+          </a>
+          <a href="contact.html" class="inline-flex items-center px-6 py-3 bg-opacity-80 text-white text-sm font-medium rounded-full hover:bg-opacity-90 transition-all">
+            Book a Visit
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-ink text-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 py-16 border-y border-slate-700/30">
+        <div class="md:col-span-2">
+          <h3 class="text-xl font-bold font-heading mb-4">LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Compassionate care closer to home. We are dedicated to providing quality healthcare services to our community with integrity and excellence.
+          </p>
+        </div>
+        
+        <div>
+          <h4 class="font-bold font-heading text-sm mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-slate-400 text-sm">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-bold font-heading text-sm mb-4">Contact</h4>
+          <ul class="space-y-3 text-slate-400 text-sm">
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-primary" viewBox="0 0 24 24" fill="currentColor"><path d="M2 3h20v2H2V3zm0 6h20v2H2V9zm0 6h20v2H2v-2zm16-6v2h2V9h-2zm0 6v2h2v-2H18zm6-6v2h2v-2H18zm6 8v2h2v-2h-2zm-4 6v2h2v-2H22zm-9 4c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zm0 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4z"/></svg>
+              Valand-Society, Plot -59, Bhavnagar - Sidsar Rd, beside Rudra Restaurant, Kailash Dham Society, Bhavnagar, Gujarat 364002
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-primary" viewBox="0 0 24 24" fill="currentColor"><path d="M2 3h20v2H2V3zm0 6h20v2H2V9zm0 6h20v2H2v-2zm16-6v2h2V9h-2zm0 6v2h2v-2H18zm6 8v2h2v-2h-2zm-4-12a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2H7zm6 6v2H7v-2h2zm-6.16-2.72a2.98 2.98 0 0 1-.74-.45-.28.28 0 0 0-.14-.02.28.28 0 0 0-.02.14 2.98 2.98 0 0 1-.45-.74zm15.76 4.65a2.98 2.98 0 0 1-.74.45.28.28 0 0 0-.14.02.28.28 0 0 0-.02.14 2.98 2.98 0 0 1-.45.74zm-9.26-5.28.74-.45a.28.28 0 0 0-.02-.14.28.28 0 0 0-.14-.14zM4.96 5.3a2.98 2.98 0 0 1 .74-.45.28.28 0 0 0 .14-.02.28.28 0 0 0 .02-.14 2.98 2.98 0 0 1 .45-.74zm9.26 5.28-.74.45a.28.28 0 0 0 .02.14.28.28 0 0 0 .14.14z"/></svg>
+              074900 98686
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-primary" viewBox="0 0 24 24" fill="currentColor"><path d="M2 3h20v2H2V3zm0 6h20v2H2V9zm0 6h20v2H2v-2zm16-6v2h2V9h-2zm0 6v2h2v-2H18z"/></svg>
+              Mon - Sat: By Appointment / Call for Hours
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="pt-8 border-t border-slate-800/20 text-center text-slate-400 text-sm">
+        <p>2024 LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    
+    if (mobileMenuBtn && mobileDrawer) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('translate-x-0');
+        mobileDrawer.classList.toggle('hidden');
+      });
+    }
+    
+      // Close drawer on link click
+      mobileDrawer.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileDrawer.classList.add('translate-x-full');
+          mobileDrawer.classList.add('hidden');
+        });
+      });
+    }
+    
+    // IntersectionObserver for scroll reveal
+    document.addEventListener('DOMContentLoaded', () => {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+      
+      // Reveal elements that have the reveal class
+      document.querySelectorAll('.reveal').forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+    });
+  </script>
+  
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/917490098686" class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-green-500 rounded-full hover:bg-green-600 transition-colors shadow-lg shadow-slate-900/5" aria-label="WhatsApp">
+    <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor"><path d="M17.12 2H6.88C5.14 2 4 3.14 4 5v14c0 1.53.64 3 .88 4.12L5.12 21l7.6-3.8L21 12.68V5c0-1.12-.38-2.23-.88-3.12zM12 7.59l5.17 2.08c.18.07.37.07.55 0l5.16-2.08c.36-.15.53-.39.53-.65V4.3c0-.26-.17-.5-.53-.65l-5.16-2.08c-.37-.15-1.08-.15-1.45 0L7.83 5.42c-.37.15-.53.39-.53.65v6.95z"/></svg>
+  </a>
+
+</body>
+</html>
