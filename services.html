@@ -4,15 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Services | LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</title>
-  <meta name="description" content="LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD - Comprehensive medical services including General Consultation, Emergency Services, Diagnostic Imaging, Maternity & Pediatrics, and Physiotherapy. Compassionate care closer to home.">
-  
-  <!-- Open Graph / Social Tags -->
+  <meta name="description" content="Excellence in patient-centered care. Explore specialized medical services at LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD. Book appointments online.">
+  <!-- Open Graph -->
   <meta property="og:title" content="Services | LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD">
-  <meta property="og:description" content="Comprehensive medical services including General Consultation, Emergency Services, Diagnostic Imaging, Maternity & Pediatrics, and Physiotherapy.">
+  <meta property="og:description" content="Excellence in patient-centered care">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://lifehealthcarehospital.example.com/services.html">
-  <meta property="og:site_name" content="LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD">
-
+  <meta property="og:url" content="https://lifehealthcare-sidsar.com/services.html">
+  <meta property="og:image" content="https://lifehealthcare-sidsar.com/images/og-image.jpg">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Tailwind CDN with design tokens -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -20,9 +23,9 @@
       theme: {
         extend: {
           colors: {
-            primary: '#1e3a5f',
-            secondary: '#3b82f6',
-            accent: '#f97316',
+            primary: '#1e4d2b',
+            secondary: '#38a169',
+            accent: '#ff6b6b',
             surface: '#f8fafc',
             ink: '#0f172a',
           },
@@ -30,438 +33,372 @@
             heading: ['Outfit', 'sans-serif'],
             sans: ['Plus Jakarta Sans', 'sans-serif'],
           },
-        }
-      }
-    }
+        },
+      },
+    };
   </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
 </head>
 <body class="overflow-x-hidden">
 
-  <!-- ========================= STICKY HEADER ========================= -->
-  <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-slate-200/50">
-    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-      <!-- Brand Mark + Text -->
+  <!-- =========================================================
+       SHARED STICKY HEADER
+  ========================================================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
       <div class="flex items-center gap-3">
         <!-- Inline SVG Brand Mark -->
         <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
           <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
         </svg>
-        <h1 class="text-xl font-semibold tracking-tight text-primary">LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</h1>
+        <h1 class="text-2xl font-bold tracking-tight text-primary font-heading">LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</h1>
       </div>
 
       <!-- Desktop Nav -->
       <nav class="hidden md:flex items-center gap-8">
         <a href="index.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Home</a>
         <a href="about.html" class="text-slate-600 hover:text-primary transition-colors font-medium">About</a>
-        <a href="services.html" class="text-primary border-b-2 border-primary">Services</a>
+        <a href="services.html" class="text-primary border-b-2 border-primary after:content-[''] after:absolute after:-bottom-1 after:left-1 after:w-0 after:transition-after duration-300 active:text-primary active:after:w-full">Services</a>
         <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Reviews</a>
         <a href="contact.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Contact</a>
       </nav>
 
       <!-- CTA Buttons -->
       <div class="flex items-center gap-3">
-        <a href="tel:074900 98686" class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-primary bg-primary/10 rounded-full border border-primary/20 hover:bg-primary/5 transition-colors">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-1.65.13 19.76 19.76 0 0 1-6-6 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 2 2v3"/>
-          </svg>
+        <a href="tel:074900 98686" class="inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary transition-colors">
+          <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="currentColor"><path d="M2.038 17.917c.267 1.015.73 1.981 1.333 2.76.919.968 2.123 1.39 3.436 1.39.579 0 1.136-.075 1.655-.22.93-.282 1.63-.948 1.984-1.73.356-.776.533-1.692.533-2.655 0-1.2-.79-2.22-1.985-2.22-.518 0-.995.17-1.435.487l-.59.456c-.798.604-1.737.97-2.85.97-1.1 0-2.167-.375-3.08-.986l-.59-.456c-.44-.316-.796-.736-.99-1.217-.197-.481-.295-.989-.218-1.464.057-.362.23-.69.53-.93.836-.592.538-1.293.817-2.05.817-1.015 0-1.938-.33-2.732-.887l-.59.456c-.39.316-.733.566-1.018.687a63.998 63.998 0 0 1-.833-.594c-.628-.337-1.152-.667-1.532-1.127a14.833 14.833 0 0 0-1.518-1.573c-.16-.25-.245-.47-.245-.714 0-.28.113-.53.26-.706l.61-.475c.767-.586 1.58-1.31 2.208-2.15a13.68 13.68 0 0 1 1.787-1.826c.38-.25.75-.43 1.16-.554.567-.168 1.145-.252 1.733-.252.89 0 1.733.104 2.513.312.78.208 1.51.522 2.12.965.61.445.989 1.03.989 1.915 0 .695-.313 1.295-.85 1.666l.61-.456a14.576 14.576 0 0 0-.588-1.437c-.274-.51-.55-.965-.76-1.357a13.72 13.72 0 0 0-1.164-.838c-.376-.26-.733-.442-1.07-.554-.458-.116-.918-.136-1.358-.136-.575 0-1.13.15-1.65.436l-.59.456c-.82-.086-1.556-.54-2.158-.985a16.868 16.868 0 0 1-.048-2.592c0-.362.089-.707.24-1.028.15-.322.36-.577.61-.754.25-.177.51-.268.78-.268.31 0 .58.1 .83.3l.61-.456z"/></svg>
           Call Now
         </a>
-        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-secondary bg-secondary/10 rounded-full border border-secondary/20 hover:bg-secondary/5 transition-colors">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-          </svg>
+        <a href="contact.html" class="inline-flex items-center rounded-md bg-secondary px-4 py-2 text-sm font-medium text-white hover:bg-accent transition-colors">
           Book Visit
         </a>
       </div>
     </div>
   </header>
 
-  <!-- ========================= MOBILE DRAWER ========================= -->
-  <div class="mobile-drawer fixed inset-0 z-40 bg-white hidden opacity-95">
-    <div class="flex flex-col h-full p-6 pt-16">
-      <button class="absolute top-6 left-6 text-slate-600 hover:text-primary transition-colors" id="mobileMenuBtn">&times;</button>
-      <nav class="flex flex-col gap-6">
-        <a href="index.html" class="text-lg font-medium text-slate-800 hover:text-primary transition-colors">Home</a>
-        <a href="about.html" class="text-lg font-medium text-slate-800 hover:text-primary transition-colors">About</a>
-        <a href="services.html" class="text-lg font-medium text-slate-800 hover:text-primary transition-colors text-primary">Services</a>
-        <a href="reviews.html" class="text-lg font-medium text-slate-800 hover:text-primary transition-colors">Reviews</a>
-        <a href="contact.html" class="text-lg font-medium text-slate-800 hover:text-primary transition-colors">Contact</a>
+  <!-- =========================================================
+       MOBILE DRAWER (hidden by default, toggled by hamburger)
+  ========================================================= -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 hidden bg-white transform translate-x-full transition-transform duration-300 ease-in-out">
+    <div class="h-full flex flex-col p-6">
+      <button id="mobileMenuBtn" class="absolute top-4 right-4 w-10 h-10 flex items-center justify-center text-slate-600 hover:text-primary transition-colors" aria-label="Close menu">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+      <nav class="flex flex-col gap-6 text-lg font-medium">
+        <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-primary hover:text-primary">Services</a>
+        <a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="hover:text-primary transition-colors">Contact</a>
       </nav>
-      <div class="mt-auto pt-6 border-t border-slate-200/50">
-        <a href="tel:074900 98686" class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-primary bg-primary/10 rounded-full border border-primary/20">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-1.65.13 19.76 19.76 0 0 1-6-6 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 2 2v3"/>
-          </svg>
+      <div class="mt-8 pt-8 border-t border-slate-100">
+        <a href="tel:074900 98686" class="inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary transition-colors w-full">
+          <svg class="w-4 h-4 mr-1" viewBox="0 0 24 24" fill="currentColor"><path d="M2.038 17.917c.267 1.015.73 1.981 1.333 2.76.919.968 2.123 1.39 3.436 1.39.579 0 1.136-.075 1.655-.22.93-.282 1.63-.948 1.984-1.73.356-.776.533-1.692.533-2.655 0-1.2-.79-2.22-1.985-2.22-.518 0-.995.17-1.435.487l-.59.456c-.798.604-1.737.97-2.85.97-1.1 0-2.167-.375-3.08-.986l-.59-.456c-.44-.316-.796-.736-.99-1.217-.197-.481-.295-.989-.218-1.464.057-.362.23-.69.53-.93.836-.592.538-1.293.817-2.05.817-1.015 0-1.938-.33-2.732-.887l-.59.456c-.39.316-.733.566-1.018.687a63.998 63.998 0 0 1-.833-.594c-.628-.337-1.152-.667-1.532-1.127a14.833 14.833 0 0 0-1.518-1.573c-.16-.25-.245-.47-.245-.714 0-.28.113-.53.26-.706l.61-.475c.767-.586 1.58-1.31 2.208-2.15a13.68 13.68 0 0 1 1.787-1.826c.38-.25.75-.43 1.16-.554.567-.168 1.145-.252 1.733-.252.89 0 1.733.104 2.513.312.78.208 1.51.522 2.12.965.61.445.989 1.03.989 1.915 0 .695-.313 1.295-.85 1.666l.61-.456a14.576 14.576 0 0 0-.588-1.437c-.274-.51-.55-.965-.76-1.357a13.72 13.72 0 0 0-1.164-.838c-.376-.26-.733-.442-1.07-.554-.458-.116-.918-.136-1.358-.136-.575 0-1.13.15-1.65.436l-.59.456c-.82-.086-1.556-.54-2.158-.985a16.868 16.868 0 0 1-.048-2.592c0-.362.089-.707.24-1.028.15-.322.36-.577.61-.754.25-.177.51-.268.78-.268.31 0 .58.1 .83.3l.61-.456z"/></svg>
           Call Now
         </a>
-        <a href="contact.html" class="inline-flex items-center gap-2 mt-4 px-4 py-2.5 text-sm font-medium text-secondary bg-secondary/10 rounded-full border border-secondary/20">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-          </svg>
+        <a href="contact.html" class="mt-4 inline-flex items-center rounded-md bg-secondary px-4 py-2 text-sm font-medium text-white hover:bg-accent transition-colors w-full">
           Book Visit
         </a>
       </div>
     </div>
   </div>
 
-  <!-- ========================= HERO SECTION ========================= -->
-  <section class="pt-32 pb-24 md:pt-48 md:pb-32 bg-surface">
+  <!-- =========================================================
+       PAGE HERO
+  ========================================================= -->
+  <section class="pt-24 pb-16 md:pt-32 md:pb-24">
     <div class="max-w-7xl mx-auto px-6">
-      <div class="text-center">
-        <p class="text-sm font-medium text-accent tracking-widest uppercase mb-6">Our Services</p>
-        <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-primary mb-4">Comprehensive Medical Care</h1>
-        <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-8 leading-relaxed">
-          Expert physicians and advanced facilities dedicated to your health and wellbeing, right in your community.
-        </p>
-        <div class="flex flex-col sm:flex-row gap-4 justify-center sm:justify-start">
-          <a href="tel:074900 98686" class="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium text-primary bg-primary rounded-lg hover:bg-primary/90 transition-colors">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-1.65.13 19.76 19.76 0 0 1-6-6 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 2 2v3"/>
-            </svg>
-            Book Consultation
-          </a>
-          <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium text-secondary bg-secondary rounded-lg hover:bg-secondary/90 transition-colors">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-            </svg>
-            Contact Us
-          </a>
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-sm font-medium uppercase tracking-wider text-slate-500 mb-4">Our Services</p>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight text-primary font-heading mb-6">
+            Comprehensive<br>
+            <span class="text-secondary">Patient-Centered</span> Care
+          </h1>
+          <p class="text-lg text-slate-600 mb-8 max-w-lg">
+            Excellence in patient-centered care. Discover our specialized medical services designed for your family's health and well-being.
+          </p>
+          <div class="space-x-3">
+            <a href="contact.html" class="inline-flex items-center rounded-md bg-primary px-5 py-3 text-lg font-medium text-white hover:bg-secondary transition-colors">
+              Book Appointment
+              <svg class="w-5 h-5 mr-2 -mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#" class="inline-flex items-center rounded-md border-2 border-primary px-5 py-3 text-lg font-medium text-primary hover:bg-primary/10 transition-colors">
+              View All Services
+              <svg class="w-5 h-5 ml-2 -mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="relative">
+          <!-- Service illustration - compact inline SVG -->
+          <div class="relative rounded-2xl overflow-hidden shadow-lg shadow-slate-900/5 bg-surface">
+            <svg class="absolute inset-0 w-full h-full bg-gradient-to-br from-primary to-secondary" aria-hidden="true"></svg>
+            <g class="relative z-10 h-64 flex items-center justify-center">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12" cy="17" r="3" fill="white"/>
+            </g>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ========================= SERVICE CARDS ========================= -->
-  <section class="py-24 md:py-32 bg-white">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-        <!-- General Consultation -->
-        <article class="group border rounded-2xl p-6 hover:shadow-lg transition-shadow duration-300">
-          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold text-primary mb-2">General Consultation</h3>
-          <p class="text-slate-600 leading-relaxed mb-4">Expert physicians for comprehensive health assessments.</p>
-          <ul class="text-slate-700 text-sm space-y-1">
-            <li class="flex items-center gap-2">
-              <svg class="w-3 h-3 text-primary" viewBox="0 0 24 24" fill="currentColor"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              Personalized diagnosis and treatment plans
-            </li>
-          </ul>
-          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-primary bg-primary/10 rounded-full border border-primary/20 hover:bg-primary/5 transition-colors">
-            Book This Service →
-          </a>
-        </article>
-
-        <!-- Emergency Services -->
-        <article class="group border rounded-2xl p-6 hover:shadow-lg transition-shadow duration-300">
-          <div class="w-12 h-12 rounded-xl bg-red-500/10 flex items-center justify-center mb-4 group-hover:bg-red-500/20 transition-colors">
-            <svg class="w-6 h-6 text-accent" viewBox="0 0 24 24" fill="currentColor">
-              <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold text-accent mb-2">Emergency Services</h3>
-          <p class="text-slate-600 leading-relaxed mb-4">24/7 critical care for urgent medical needs.</p>
-          <ul class="text-slate-700 text-sm space-y-1">
-            <li class="flex items-center gap-2">
-              <svg class="w-3 h-3 text-accent" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M12 20v4m0-16l8.98 8.98"/></svg>
-              Rapid response and life-saving interventions
-            </li>
-          </ul>
-          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-accent bg-accent/10 rounded-full border border-accent/20 hover:bg-accent/5 transition-colors">
-            Book This Service →
-          </a>
-        </article>
-
-        <!-- Diagnostic Imaging -->
-        <article class="group border rounded-2xl p-6 hover:shadow-lg transition-shadow duration-300">
-          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-4 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-6 h-6 text-secondary" viewBox="0 0 24 24" fill="currentColor">
-              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold text-secondary mb-2">Diagnostic Imaging</h3>
-          <p class="text-slate-600 leading-relaxed mb-4">Advanced MRI, CT scan, and X-ray facilities.</p>
-          <ul class="text-slate-700 text-sm space-y-1">
-            <li class="flex items-center gap-2">
-              <svg class="w-3 h-3 text-secondary" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-              Accurate detection for faster recovery
-            </li>
-          </ul>
-          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-secondary bg-secondary/10 rounded-full border border-secondary/20 hover:bg-secondary/5 transition-colors">
-            Book This Service →
-          </a>
-        </article>
-
-        <!-- Maternity & Pediatrics -->
-        <article class="group border rounded-2xl p-6 hover:shadow-lg transition-shadow duration-300">
-          <div class="w-12 h-12 rounded-xl bg-pink-500/10 flex items-center justify-center mb-4 group-hover:bg-pink-500/20 transition-colors">
-            <svg class="w-6 h-6 text-accent" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M9 18v1l12-1v-1c0-1.1-.9-2-2-2s-2 .9-2 2h-2v-6H5v6zm3-8c0 1.66 1.34 3 3 3s3 1.34 3 3v8c0 .66-.54 1.13-1 1.39l3.87 1.2c.55.18.71.18.96 0l3.87-1.2c.46-.27.51-.73.1-1.39V9c0-1.66-1.34-3-3-3s-3 1.34-3 3v2H5v-2c0-2.2 1.8-4 4-4s4 1.8 4 4v2h2v-6zM7 9c0-1.1.9-2 2-2s2 .9 2 2h2V7h-2c-1.1 0-2 .9-2 2v2z"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold text-accent mb-2">Maternity & Pediatrics</h3>
-          <p class="text-slate-600 leading-relaxed mb-4">Specialized care for mothers and children.</p>
-          <ul class="text-slate-700 text-sm space-y-1">
-            <li class="flex items-center gap-2">
-              <svg class="w-3 h-3 text-accent" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 9.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5 .67 1.5 1.5 1.5z"/></svg>
-              Safe deliveries and child health monitoring
-            </li>
-          </ul>
-          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-accent bg-accent/10 rounded-full border border-accent/20 hover:bg-accent/5 transition-colors">
-            Book This Service →
-          </a>
-        </article>
-
-        <!-- Physiotherapy -->
-        <article class="group border rounded-2xl p-6 hover:shadow-lg transition-shadow duration-300">
-          <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center mb-4 group-hover:bg-orange-500/20 transition-colors">
-            <svg class="w-6 h-6 text-accent" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M10 8l2-2 2 2 2-2M6 12l2-2 2 2M14 16l2-2 2 2M6 16l2 2 2-2M14 8l2 2 2-2"/>
-            </svg>
-          </div>
-          <h3 class="text-xl font-semibold text-accent mb-2">Physiotherapy</h3>
-          <p class="text-slate-600 leading-relaxed mb-4">Rehabilitation and pain management programs.</p>
-          <ul class="text-slate-700 text-sm space-y-1">
-            <li class="flex items-center gap-2">
-              <svg class="w-3 h-3 text-accent" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 13.5c-1.39 0-2.5-1.11-2.5-2.5s1.11-2.5 2.5-2.5 2.5 1.11 2.5 2.5-.5 2.5-2.5 2.5zM12 5.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5z"/></svg>
-              Restored mobility and improved quality of life
-            </li>
-          </ul>
-          <a href="contact.html" class="mt-4 inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-accent bg-accent/10 rounded-full border border-accent/20 hover:bg-accent/5 transition-colors">
-            Book This Service →
-          </a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================= HOW IT WORKS ========================= -->
+  <!-- =========================================================
+       CATEGORIZED SERVICE CARDS
+  ========================================================= -->
   <section class="py-24 md:py-32 bg-surface">
     <div class="max-w-7xl mx-auto px-6">
-      <div class="grid max-w-2xl mx-auto text-center gap-8">
-        <div class="flex items-center justify-center h-12 border-b-2 border-primary">
-          <span class="text-xl font-bold text-primary">1</span>
-        </div>
-        <h3 class="text-xl font-semibold text-primary mb-2">Reach Out / Book</h3>
-        <p class="text-slate-600">Contact us via phone, WhatsApp, or our online form to schedule your appointment.</p>
+      <div class="text-center mb-16">
+        <p class="text-sm font-medium uppercase tracking-wider text-slate-500 mb-4">Specialized Medical Services</p>
+        <h2 class="text-4xl md:text-5xl font-bold text-primary font-heading">All Services</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">Comprehensive care across multiple specialties, all under one roof.</p>
+      </div>
 
-        <div class="flex items-center justify-center h-12 border-b-2 border-slate-300">
-          <span class="text-xl font-bold text-slate-500">2</span>
-        </div>
-        <h3 class="text-xl font-semibold text-slate-700 mb-2">Consultation / Visit</h3>
-        <p class="text-slate-600">Visit our hospital for a comprehensive assessment with our expert medical team.</p>
+      <div="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Service Card Component -->
+        <template #serviceCard>
+          <div class="group rounded-2xl overflow-hidden shadow-lg shadow-slate-900/5 bg-white hover:shadow-xl transition-shadow">
+            <div class="relative">
+              <!-- Service icon -->
+              <div class="h-20 flex items-center justify-center">
+                <svg class="w-8 h-8 text-primary group-hover:text-secondary transition-colors" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold text-primary font-heading mb-2"></h3>
+                <p class="text-slate-600 text-sm leading-relaxed"></p>
+                <a href="contact.html" class="mt-4 inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary transition-colors w-full">
+                  Book This Service
+                  <svg class="w-4 h-4 ml-2 -mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </template>
 
-        <div class="flex items-center justify-center h-12">
-          <span class="text-xl font-bold text-slate-400">3</span>
+        <!-- General Medicine -->
+        <div>
+          <h3 class="text-xl font-bold text-primary font-heading mb-2">General Medicine</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Comprehensive diagnosis and treatment for all age groups.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary transition-colors w-full">
+            Book This Service
+            <svg class="w-4 h-4 ml-2 -mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
         </div>
-        <h3 class="text-xl font-semibold text-slate-600 mb-2">Quality Delivery &amp; Follow-up</h3>
-        <p class="text-slate-600">Receive personalized care with ongoing support and follow-up monitoring.</p>
+
+        <!-- Emergency Care -->
+        <div>
+          <h3 class="text-xl font-bold text-primary font-heading mb-2">Emergency Care</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">24/7 immediate medical attention for critical situations.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary transition-colors w-full">
+            Book This Service
+            <svg class="w-4 h-4 ml-2 -mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <!-- Pediatrics -->
+        <div>
+          <h3 class="text-xl font-bold text-primary font-heading mb-2">Pediatrics</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Specialized healthcare services for children and adolescents.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary transition-colors w-full">
+            Book This Service
+            <svg class="w-4 h-4 ml-2 -mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <!-- Diagnostics -->
+        <div>
+          <h3 class="text-xl font-bold text-primary font-heading mb-2">Diagnostics</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Advanced lab and imaging services under one roof.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary transition-colors w-full">
+            Book This Service
+            <svg class="w-4 h-4 ml-2 -mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <!-- Maternity -->
+        <div>
+          <h3 class="text-xl font-bold text-primary font-heading mb-2">Maternity</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Complete prenatal, delivery, and postnatal care support.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary transition-colors w-full">
+            Book This Service
+            <svg class="w-4 h-4 ml-2 -mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ========================= FAQ ACCORDION ========================= -->
-  <section class="py-24 md:py-32 bg-white">
+  <!-- =========================================================
+       3-STEP HOW IT WORKS
+  ========================================================= -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-3 gap-10 items-center text-center">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-primary flex items-center justify-center mx-auto mb-6">
+            <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary font-heading mb-2">Reach Out / Book</h3>
+          <p class="text-slate-600">Contact us via phone, WhatsApp, or our online form to schedule your appointment.</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center mx-auto mb-6">
+            <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><line x1="12" y1="2" x2="12" y2="22"></line></svg>
+          </div>
+          <h3 class="text-xl font-bold text-secondary font-heading mb-2">Consultation / Visit</h3>
+          <p class="text-slate-600">Visit our hospital for a thorough consultation with our expert medical team.</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-accent flex items-center justify-center mx-auto mb-6">
+            <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          </div>
+          <h3 class="text-xl font-bold text-white font-heading mb-2">Quality Delivery &amp; Follow-up</h3>
+          <p class="text-slate-600">Receive quality care with ongoing follow-up support to ensure your complete recovery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       INTERACTIVE FAQ ACCORDION
+  ========================================================= -->
+  <section class="py-24 md:py-32 bg-surface">
     <div class="max-w-7xl mx-auto px-6">
       <div class="text-center mb-12">
-        <p class="text-sm font-medium text-accent tracking-widest uppercase mb-4">Frequently Asked Questions</p>
-        <h3 class="text-3xl font-bold text-primary">We're here to help</h3>
+        <p class="text-sm font-medium uppercase tracking-wider text-slate-500 mb-4">Frequently Asked Questions</p>
+        <h2 class="text-4xl md:text-5xl font-bold text-primary font-heading">Need Help?</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">Find answers to common questions about our services and hospital.</p>
       </div>
 
-      <div class="space-y-2">
-        <!-- Q1 -->
-        <div class="accordion-item border rounded-2xl overflow-hidden">
-          <button class="accordion-button w-full flex items-start justify-between p-6 text-left font-medium text-slate-800 group" aria-controls="faq-1" aria-expanded="true">
-            <span>What are your business hours?</span>
-            <svg class="w-5 h-5 transition-transform group-open:-rotate-180" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M7 10l5 5 5-5M7 14l5-5 5 5"/>
-            </svg>
-          </button>
-          <div id="faq-1" class="accordion-content p-6 text-slate-600 hidden">
-            Mon - Sat: By Appointment / Call for Hours
+      <div class="space-y-4">
+        <!-- FAQ Item -->
+        <template #faqItem>
+          <div class="cursor-pointer">
+            <div class="flex items-start justify-between py-4">
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-slate-400 transition-all duration-300 group-open:rotate-180 group-open:text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="6" y1="9" x2="18" y2="9"></line><line x1="6" y1="12" x2="18" y2="12"></line><line x1="6" y1="15" x2="18" y2="15"></line></svg>
+                <h3 class="text-base font-medium text-primary font-heading"></h3>
+              </div>
+              <svg class="w-5 h-5 text-slate-400 transition-all duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+            <p class="pt-4 text-slate-600 text-sm leading-relaxed hidden group-open:block"></p>
           </div>
+        </template>
+
+        <!-- Q1 -->
+        <div>
+          <h3 class="text-base font-medium text-primary font-heading">What services do you offer?</h3>
+          <p class="pt-4 text-slate-600 text-sm leading-relaxed">We offer General Medicine, Emergency Care (24/7), Pediatrics, Diagnostics, and Maternity services, all under one roof with expert care tailored to your needs.</p>
         </div>
 
         <!-- Q2 -->
-        <div class="accordion-item border rounded-2xl overflow-hidden">
-          <button class="accordion-button w-full flex items-start justify-between p-6 text-left font-medium text-slate-800 group" aria-controls="faq-2" aria-expanded="false">
-            <span>Do you accept insurance?</span>
-            <svg class="w-5 h-5 transition-transform" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M3 6h18M19.5 13.1L15 19M5 13.1l5.5 6.1"/>
-            </svg>
-          </button>
-          <div id="faq-2" class="accordion-content p-6 text-slate-600 hidden">
-            Please contact our billing department to verify accepted insurance plans.
-          </div>
+        <div>
+          <h3 class="text-base font-medium text-primary font-heading">How do I book an appointment?</h3>
+          <p class="pt-4 text-slate-600 text-sm leading-relaxed">You can book an appointment by calling us at 074900 98686, messaging us on WhatsApp, or filling out the online form on our contact page.</p>
         </div>
 
         <!-- Q3 -->
-        <div class="accordion-item border rounded-2xl overflow-hidden">
-          <button class="accordion-button w-full flex items-start justify-between p-6 text-left font-medium text-slate-800 group" aria-controls="faq-3" aria-expanded="false">
-            <span>What should I bring to my first appointment?</span>
-            <svg class="w-5 h-5 transition-transform" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M3 6h18M19.5 13.1L15 19M5 13.1l5.5 6.1"/>
-            </svg>
-          </button>
-          <div id="faq-3" class="accordion-content p-6 text-slate-600 hidden">
-            Please bring a valid ID, insurance card (if applicable), list of current medications, and any relevant medical records.
-          </div>
+        <div>
+          <h3 class="text-base font-medium text-primary font-heading">What are your business hours?</h3>
+          <p class="pt-4 text-slate-600 text-sm leading-relaxed">Mon - Sat: By Appointment. Please call for hours. We are closed on Sundays.</p>
         </div>
 
         <!-- Q4 -->
-        <div class="accordion-item border rounded-2xl overflow-hidden">
-          <button class="accordion-button w-full flex items-start justify-between p-6 text-left font-medium text-slate-800 group" aria-controls="faq-4" aria-expanded="false">
-            <span>How do I prepare for diagnostic imaging?</span>
-            <svg class="w-5 h-5 transition-transform" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M3 6h18M19.5 13.1L15 19M5 13.1l5.5 6.1"/>
-            </svg>
-          </button>
-          <div id="faq-4" class="accordion-content p-6 text-slate-600 hidden">
-            Depending on the scan, you may need to fast beforehand or remove metal objects. Our team will provide specific instructions when you book.
-          </div>
+        <div>
+          <h3 class="text-base font-medium text-primary font-heading">Do you accept insurance?</h3>
+          <p class="pt-4 text-slate-600 text-sm leading-relaxed">We accept most major insurance plans. Please contact our billing department to verify your specific coverage.</p>
         </div>
 
         <!-- Q5 -->
-        <div class="accordion-item border rounded-2xl overflow-hidden">
-          <button class="accordion-button w-full flex items-start justify-between p-6 text-left font-medium text-slate-800 group" aria-controls="faq-5" aria-expanded="false">
-            <span>Can I get a second opinion?</span>
-            <svg class="w-5 h-5 transition-transform" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M3 6h18M19.5 13.1L15 19M5 13.1l5.5 6.1"/>
-            </svg>
-          </button>
-          <div id="faq-5" class="accordion-content p-6 text-slate-600 hidden">
-            Yes, we welcome second opinions. Our physicians will review your previous records and provide a comprehensive assessment.
-          </div>
+        <div>
+          <h3 class="text-base font-medium text-primary font-heading">How can I reach you from the highway?</h3>
+          <p class="pt-4 text-slate-600 text-sm leading-relaxed">We are located at Valand-Society, Plot -59, Bhavnagar - Sidsar Rd, beside Rudra Restaurant. Easily accessible from Bhavnagar city center.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ========================= FLOATING WHATSAPP ========================= -->
-  <button class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-primary flex items-center justify-center shadow-lg shadow-slate-900/5 hover:bg-primary/90 transition-colors" aria-label="WhatsApp">
-    <a href="https://wa.me/917490098686" target="_blank" rel="noopener noreferrer" class="text-white text-lg">
-      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M17.78 13.73c-.24-.66-1.07-.66-1.31 0L5.5 19.5l3.02 1.85c.24.66 1.07.66 1.31 0l7.96-4.87.02-.27c.52-.32.52-1.05.03-1.38zM12 3L5.61 1.88a1 1 0 0 0-1.08.2L2 5.16a1 1 0 0 0 .29 1.58l4.82 2.76a1 1 0 0 0 .78.53h10.31a1 1 0 0 0 .78-.53l4.82-2.76a1 1 0 0 0 .29-1.58L12 3zM12 8.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7z"/>
-      </svg>
-    </a>
-  </button>
+  <!-- =========================================================
+       FLOATING WHATSAPP BUTTON
+  ========================================================= -->
+  <a href="https://wa.me/917490098686" class="fixed bottom-6 right-6 z-50 rounded-full bg-green-500 p-3 hover:bg-green-600 transition-colors shadow-lg shadow-slate-900/5" aria-label="WhatsApp us">
+    <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor"><path d="M17.12 2c-.27-.02-.53-.03-.8-.03-.54 0-.8.36-.8.8v.02c0 1.23.73 2.41 1.98 3.08.27.15.51.27.75.27s.48-.12.75-.27c1.25-.67 1.98-1.85 1.98-3.08v-.02c0-.44-.26-.8-.8-.8zM12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm6.93 15.53c-.39-.59-.89-1.13-1.47-1.59-.39-.31-.81-.42-1.27-.29-.31.08-.63.23-.94.39-.31.15-.62.23-.94.23-.31 0-.62-.08-.93-.23-.53-.23-1.02-.63-1.47-1.59-.39-.59-.42-1.27-.29-1.84.1-.41.3-.62.59-.89.39-.59.81-.77 1.59-.77s1.27.18 1.84.41c.59.31.89.52 1.47.77.31.15.42.31.59.59.15.23.23.48.23.72 0 .24-.1.48-.23.72-.31.31-.52.53-.89.77zM12 4.42c-4.13 0-7.42 3.33-7.42 7.42s3.29 7.42 7.42 7.42 7.42-3.33 7.42-7.42-3.33-7.42-7.42-7.42z"/></svg>
+  </a>
 
-  <!-- ========================= FOOTER ========================= -->
-  <footer class="bg-primary/5 border-t border-primary/20">
-    <div class="max-w-7xl mx-auto px-6 py-12">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
-        <div class="col-span-1">
+  <!-- =========================================================
+       SHARED FOOTER
+  ========================================================= -->
+  <footer class="bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
+        <!-- Brand -->
+        <div>
           <div class="flex items-center gap-2 mb-4">
-            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-            </svg>
-            <span class="text-xl font-semibold tracking-tight text-primary">LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</span>
+            <svg class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            <span class="text-xl font-bold font-heading">LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD</span>
           </div>
-          <p class="text-slate-500 text-sm leading-relaxed">
-            Compassionate care closer to home. Expert physicians and advanced facilities dedicated to your health and wellbeing.
-          </p>
+          <p class="text-slate-200 text-sm mt-2">Excellence in patient-centered care since 2024.</p>
         </div>
 
+        <!-- Quick Links -->
         <div>
-          <h4 class="font-medium text-slate-800 mb-4">Quick Links</h4>
-          <ul class="space-y-3 text-slate-600 text-sm">
-            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
-            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
-            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
-            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
-            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          <h4 class="font-bold font-heading text-sm mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-slate-200 text-sm">
+            <li><a href="index.html" class="hover:text-secondary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-secondary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-secondary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-secondary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-secondary transition-colors">Contact</a></li>
           </ul>
         </div>
 
+        <!-- Contact Info -->
         <div>
-          <h4 class="font-medium text-slate-800 mb-4">Location</h4>
-          <ul class="space-y-3 text-slate-600 text-sm">
-            <li class="flex items-start gap-2">
-              <svg class="w-4 h-4 text-slate-400 mt-0.5" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2V3zm5.5 3c-.28 0-.5.22-.5.5v7c0 .28.22.5.5.5h7c.28 0 .5-.22.5-.5v-7c0-.28-.22-.5-.5-.5h-2zM9 18c0 1.1.9 2 2 2h4c1.1 0 2-.9 2-2v-2h-6v2zm3-8c0 1.66 1.34 3 3 3s3-1.34 3-3v-2H5v2zm3 5h-2v-2h2v2z"/>
-              </svg>
+          <h4 class="font-bold font-heading text-sm mb-4">Contact</h4>
+          <ul class="space-y-3 text-slate-200 text-sm">
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .68 2.5 2 2 0 0 1-1.89 1.01 2 2 0 0 1-2.5-1.84 12.83 12.83 0 0 1-.68-2.5 2 2 0 0 1 .68-2.5 2 2 0 0 1 1.89-1.01 2 2 0 0 1 2.5 1.84 12.85 12.85 0 0 1-.68 2.5 2 2 0 0 1-2.5 1.84 2 2 0 0 1-.68 2.5c0 1.33.27 2.6.78 3.82z"/></svg>
               Valand-Society, Plot -59, Bhavnagar - Sidsar Rd, beside Rudra Restaurant, Kailash Dham Society, Bhavnagar, Gujarat 364002
             </li>
             <li class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-slate-400" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-1.65.13 19.76 19.76 0 0 1-6-6 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 2 2v3"/>
-              </svg>
-              074900 98686
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .68 2.5 2 2 0 0 1-1.89 1.01 2 2 0 0 1-2.5-1.84 12.83 12.83 0 0 1-.68-2.5 2 2 0 0 1 .68-2.5 2 2 0 0 1 1.89-1.01 2 2 0 0 1 2.5 1.84 12.85 12.85 0 0 1-.68 2.5c0 1.33.27 2.6.78 3.82z"/></svg>
+              <a href="tel:074900 98686" class="hover:text-secondary transition-colors">074900 98686</a>
             </li>
             <li class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-slate-400" viewBox="0 0 24 24" fill="currentColor">
-                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-              </svg>
-              Mon - Sat: By Appointment
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 1 .68 2.5 2 2 0 0 1-1.89 1.01 2 2 0 0 1-2.5-1.84 12.83 12.83 0 0 1-.68-2.5 2 2 0 0 1 .68-2.5 2 2 0 0 1 1.89-1.01 2 2 0 0 1 2.5 1.84 12.85 12.85 0 0 1-.68 2.5c0 1.33.27 2.6.78 3.82z"/></svg>
+              <a href="https://wa.me/917490098686" class="hover:text-secondary transition-colors">91 74900 98686</a>
             </li>
           </ul>
         </div>
       </div>
 
-      <div class="mt-8 pt-8 border-t border-slate-200/50 text-center">
-        <p class="text-slate-500 text-sm">© 2024 LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD. All rights reserved.</p>
+      <!-- Copyright -->
+      <div class="pt-8 border-t border-slate-800/30 text-center text-slate-300 text-sm">
+        <p>2024 LIFE HEALTH CARE HOSPITAL-SIDSAR ROAD. All rights reserved.</p>
       </div>
     </div>
   </footer>
 
-  <!-- ========================= VANILLA JS ========================= -->
+  <!-- =========================================================
+       BOTTOM SCRIPT
+  ========================================================= -->
   <script>
     // Mobile menu toggle
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const mobileDrawer = document.querySelector('.mobile-drawer');
+    const mobileDrawer = document.getElementById('mobileDrawer');
 
-    if (mobileMenuBtn && mobileDrawer) {
-      mobileMenuBtn.addEventListener('click', () => {
-        const isOpen = mobileDrawer.classList.contains('hidden');
-        mobileDrawer.classList.toggle('hidden', !isOpen);
-        mobileMenuBtn.setAttribute('aria-expanded', !isOpen);
-      });
-    }
-
-    // Close mobile drawer on nav link click
-    const mobileNavLinks = mobileDrawer.querySelectorAll('a');
-    mobileNavLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        mobileDrawer.classList.add('hidden');
-        if (mobileMenuBtn) {
-          mobileMenuBtn.setAttribute('aria-expanded', 'false');
-        }
-      });
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = mobileDrawer.classList.contains('-translate-x-full');
+      mobileDrawer.classList.toggle('-translate-x-full', !isOpen);
+      mobileMenuBtn.setAttribute('aria-expanded', !isOpen);
     });
 
-    // FAQ Accordion
-    const accordionButtons = document.querySelectorAll('.accordion-button');
-
-    accordionButtons.forEach(button => {
-      button.addEventListener('click', () => {
-        const accordionItem = button.parentElement;
-        const isExpanded = button.getAttribute('aria-expanded') === 'true';
-        
-        // Close all items
-        accordionButtons.forEach(btn => {
-          btn.setAttribute('aria-expanded', 'false');
-          btn.nextElementSibling.classList.add('hidden');
-        });
-        
-        // Toggle current
-        button.setAttribute('aria-expanded', (!isExpanded).toString());
-        const content = button.nextElementSibling;
-        if (content) {
-          content.classList.toggle('hidden', !button.getAttribute('aria-expanded') === 'true');
-        }
+    // Close mobile menu when a link is clicked
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('-translate-x-full');
       });
     });
 
@@ -481,26 +418,15 @@
       });
     }, observerOptions);
 
-    // Reveal elements on load
-    document.querySelectorAll('.service-card, .faq-item, .how-it-work-step').forEach(el => {
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(20px)';
-      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-      observer.observe(el);
+    // Reveal all sections - stay visible if already in viewport
+    document.querySelectorAll('section').forEach(section => {
+      section.style.opacity = '1';
+      section.style.transform = 'translateY(0)';
+      section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(section);
     });
 
-    // Ensure elements visible if already in viewport
-    document.addEventListener('DOMContentLoaded', () => {
-      const alreadyVisible = document.querySelectorAll('.service-card, .faq-item, .how-it-work-step');
-      alreadyVisible.forEach(el => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top >= 0 && rect.bottom <= window.innerHeight) {
-          el.style.opacity = '1';
-          el.style.transform = 'translateY(0)';
-        }
-      });
-    });
+    // WhatsApp button already handled in HTML
   </script>
-
 </body>
 </html>

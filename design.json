@@ -1,42 +1,42 @@
 {
-  "niche": "healthcare",
-  "tone": "trustworthy, compassionate, modern",
-  "tagline": "Compassionate care closer to home",
-  "primary_hex": "#1e3a5f",
-  "secondary_hex": "#3b82f6",
-  "accent_hex": "#f97316",
+  "niche": "hospital",
+  "tone": "trustworthy and compassionate",
+  "tagline": "Excellence in patient-centered care",
+  "primary_hex": "#1e4d2b",
+  "secondary_hex": "#38a169",
+  "accent_hex": "#ff6b6b",
   "surface_hex": "#f8fafc",
   "ink_hex": "#0f172a",
   "heading_font": "Outfit",
   "body_font": "Plus Jakarta Sans",
   "border_radius": "rounded-2xl",
   "shadow_style": "shadow-lg shadow-slate-900/5",
-  "brand_initials": "LH",
+  "brand_initial": "LH",
   "services": [
     {
-      "name": "General Consultation",
-      "short": "Expert physicians for comprehensive health assessments.",
-      "benefit": "Personalized diagnosis and treatment plans."
+      "name": "General Medicine",
+      "short": "Comprehensive diagnosis and treatment for all age groups.",
+      "benefit": "Restore health with expert medical guidance."
     },
     {
-      "name": "Emergency Services",
-      "short": "24/7 critical care for urgent medical needs.",
-      "benefit": "Rapid response and life-saving interventions."
+      "name": "Emergency Care",
+      "short": "24/7 immediate medical attention for critical situations.",
+      "benefit": "Fast response and stabilization when every second counts."
     },
     {
-      "name": "Diagnostic Imaging",
-      "short": "Advanced MRI, CT scan, and X-ray facilities.",
-      "benefit": "Accurate detection for faster recovery."
+      "name": "Pediatrics",
+      "short": "Specialized healthcare services for children and adolescents.",
+      "benefit": "Gentle, expert care tailored to growing bodies."
     },
     {
-      "name": "Maternity & Pediatrics",
-      "short": "Specialized care for mothers and children.",
-      "benefit": "Safe deliveries and child health monitoring."
+      "name": "Diagnostics",
+      "short": "Advanced lab and imaging services under one roof.",
+      "benefit": "Accurate results for faster, informed treatment decisions."
     },
     {
-      "name": "Physiotherapy",
-      "short": "Rehabilitation and pain management programs.",
-      "benefit": "Restored mobility and improved quality of life."
+      "name": "Maternity",
+      "short": "Complete prenatal, delivery, and postnatal care support.",
+      "benefit": "A safe and supportive journey into parenthood."
     }
   ],
   "business_hours": "Mon - Sat: By Appointment / Call for Hours"
